@@ -1,461 +1,1107 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="MAAKTEK SOLUTIONS - Enabling the Future of Electronics & AI. IoT, Embedded Systems, and Artificial Intelligence Design House."
+        />
+        <title>MAAKTEK SOLUTIONS | Energizing Innovation</title>
+        <link rel="stylesheet" href="assets/css/style.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+    </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="MAAKTEK SOLUTIONS - Enabling the Future of Electronics & AI. IoT, Embedded Systems, and Artificial Intelligence Design House.">
-    <title>MAAKTEK SOLUTIONS | Energizing Innovation</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-</head>
+    <body>
+        <!-- Background Animation Canvas -->
+        <canvas id="bg-canvas"></canvas>
 
-<body>
-    <!-- Background Animation Canvas -->
-    <canvas id="bg-canvas"></canvas>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container navbar-container">
-            <a href="#" class="logo">
-                <div class="logo-symbol">M</div>
-                <div class="logo-text">
-                    MAAKTEK SOLUTIONS
-                    <span class="logo-tagline">Energizing Innovation</span>
-                </div>
-            </a>
-
-            <div class="navbar-menu">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#services" class="nav-link">Services</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
-
-            <div class="navbar-actions">
-                <div class="search-bar">
-                    <input type="text" placeholder="Search...">
-                    <button class="search-btn">🔍</button>
-                </div>
-                <a href="#contact" class="btn-connect">Connect</a>
-            </div>
-
-            <button class="navbar-toggle" aria-label="Toggle navigation">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container hero-container">
-            <div class="hero-content">
-                <div class="hero-badge reveal-right">MAAKTEK SOLUTIONS</div>
-                <h1 class="reveal-up stagger-1">Enabling the Future of<br><span class="text-gradient">Electronics &
-                        AI</span></h1>
-                <p class="hero-subtext reveal-up stagger-2">We are a premier design house specializing in IoT, Embedded
-                    Systems, and Artificial Intelligence. From concept to production, we bring your innovative ideas to
-                    life.</p>
-                <div class="hero-buttons reveal-up stagger-3">
-                    <a href="#services" class="btn btn-primary">Our Services</a>
-                    <a href="#contact" class="btn btn-outline">Contact Us</a>
-                </div>
-            </div>
-            <div class="hero-visual reveal-zoom stagger-2">
-                <div id="antigravity-core">
-                    <!-- Nucleus -->
-                    <div class="nucleus"></div>
-
-                    <!-- Orbit 1 (Outer Cyan) -->
-                    <div class="orbit-wrapper orbit-1">
-                        <div class="orbit-ring"></div>
-                        <div class="orbit-satellite"></div>
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container navbar-container">
+                <a href="#" class="logo">
+                    <div class="logo-symbol">
+                        <img src="assets/images/logos/logo1.svg" alt="MAAKTEK" class="logo-icon" />
                     </div>
-
-                    <!-- Orbit 2 (Magenta) -->
-                    <div class="orbit-wrapper orbit-2">
-                        <div class="orbit-ring"></div>
-                        <div class="orbit-satellite"></div>
+                    <div class="logo-text">
+                        MAAKTEK SOLUTIONS
+                        <span class="logo-tagline">Energizing Innovation</span>
                     </div>
+                </a>
 
-                    <!-- Orbit 3 (White) -->
-                    <div class="orbit-wrapper orbit-3">
-                        <div class="orbit-ring"></div>
-                        <div class="orbit-satellite"></div>
+                <div class="navbar-menu">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#iot-services" class="nav-link">IoT Services</a>
+                    <a href="#pcb-design" class="nav-link">PCB Design</a>
+                    <a href="#industries" class="nav-link">Industries</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <div class="navbar-actions">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search..." />
+                        <button class="search-btn">🔍</button>
+                    </div>
+                    <a href="#contact" class="btn-connect">Connect</a>
+                </div>
+
+                <button class="navbar-toggle" aria-label="Toggle navigation">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge reveal-right">MAAKTEK SOLUTIONS</div>
+                    <h1 class="reveal-up stagger-1">
+                        Enabling the Future of<br /><span class="text-gradient">Electronics & AI</span>
+                    </h1>
+                    <p class="hero-subtext reveal-up stagger-2">
+                        We are a premier design house specializing in IoT, Embedded Systems, and Artificial
+                        Intelligence. From concept to production, we bring your innovative ideas to life.
+                    </p>
+                    <div class="hero-buttons reveal-up stagger-3">
+                        <a href="#services" class="btn btn-primary">Our Services</a>
+                        <a href="#contact" class="btn btn-outline">Contact Us</a>
                     </div>
                 </div>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <span>EXPLORE</span>
-            <div class="arrow-down"></div>
-        </div>
-    </section>
+                <div class="hero-visual reveal-zoom stagger-2">
+                    <img
+                        src="assets/images/ppt/slide1_img1.png"
+                        alt="MAAKTEK SOLUTIONS"
+                        class="hero-watermark"
+                        aria-hidden="true"
+                    />
+                    <div class="atom-stage">
+                        <span class="atom-pulse pulse-1" aria-hidden="true"></span>
+                        <span class="atom-pulse pulse-2" aria-hidden="true"></span>
+                        <div id="antigravity-core">
+                            <!-- Nucleus -->
+                            <div class="nucleus"></div>
 
-    <!-- About Us -->
-    <section id="about" class="section about">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2>About <span class="text-gradient">MAAKTEK</span></h2>
-                <div class="section-line"></div>
-                <p>Nurturing the ecosystem for Intelligent Electronics & AI</p>
-            </div>
-            <div class="about-content reveal-up">
-                <p class="lead-text">MAAKTEK SOLUTIONS is a Design and Product Company focused on Intelligent
-                    Electronics, AI, ODM/OEM Services, Chip to Cloud, Internet of Things, Semiconductor Services and
-                    Embedded Systems.</p>
-                <br>
-                <div class="tech-grid">
-                    <div class="tech-item reveal-up stagger-1">
-                        <div class="tech-visual ring-visual"></div>
-                        <h3>Reduced Time to Market</h3>
-                        <p>Accelerate your product launch with our agile development processes and rapid prototyping
-                            capabilities.</p>
+                            <!-- Orbit 1 (Outer Cyan) -->
+                            <div class="orbit-wrapper orbit-1">
+                                <div class="orbit-ring"></div>
+                                <div class="orbit-satellite"></div>
+                            </div>
+
+                            <!-- Orbit 2 (Magenta) -->
+                            <div class="orbit-wrapper orbit-2">
+                                <div class="orbit-ring"></div>
+                                <div class="orbit-satellite"></div>
+                            </div>
+
+                            <!-- Orbit 3 (White) -->
+                            <div class="orbit-wrapper orbit-3">
+                                <div class="orbit-ring"></div>
+                                <div class="orbit-satellite"></div>
+                            </div>
+
+                            <!-- Orbit 4 (Inner Cyan) -->
+                            <div class="orbit-wrapper orbit-4">
+                                <div class="orbit-ring"></div>
+                                <div class="orbit-satellite"></div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="tech-item reveal-up stagger-2">
-                        <div class="tech-visual wave-visual"></div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>EXPLORE</span>
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>About <span class="text-gradient">MAAKTEK</span></h2>
+                    <div class="section-line"></div>
+                    <p>Nurturing the ecosystem for Intelligent Electronics & AI</p>
+                </div>
+                <div class="about-content reveal-up">
+                    <p class="lead-text">
+                        MAAKTEK SOLUTIONS is a Design and Product Company focused on Intelligent Electronics,
+                        AI, ODM/OEM Services, Chip to Cloud, Internet of Things, Semiconductor Services and
+                        Embedded Systems and nurturing the ecosystem for the same.
+                    </p>
+                    <p class="lead-text">
+                        MAAKTEK SOLUTIONS focuses on End to End Solutions & Services in Internet of Things,
+                        Intelligent Systems, Semiconductor Design & Services, DevOps, Blockchain, New Age
+                        Media & eLearning Solutions.
+                    </p>
+                    <p class="lead-text">
+                        MAAKTEK SOLUTIONS expertise spans ODM Services, IoT Development & Implementation,
+                        Outsourced Product Development. Our services ensure reduced Time to Market for
+                        clients. Our industry expertise includes Automotive, Business Intelligence, Consumer
+                        Electronics, Defence, Agriculture, Healthcare, Logistics, New Age Media & Education,
+                        Semiconductors, Telecom and more.
+                    </p>
+                    <p class="lead-text">
+                        We are a Product Design and Development Company, Outsourced Product Development
+                        Services provider in India.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision & Approach -->
+        <section id="vision" class="section vision">
+            <img src="assets/images/ppt/slide11_img12.png" alt="" class="vision-blob" aria-hidden="true" />
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>Our Vision & <span class="text-gradient">Approach</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="vision-content reveal-up">
+                    <blockquote>
+                        "Empowering Connectivity, Transforming Tomorrow: At MAAKTEK SOLUTIONS, we envision a
+                        future where seamless integration of electronics firmware and cutting-edge IoT
+                        solutions redefines the way we live and work. With a commitment to innovation,
+                        reliability, and sustainability, we strive to be the forefront catalysts of
+                        technological evolution. Our vision is to enable a connected world where our expertise
+                        in electronics firmware services and IoT solutions enhances efficiency, fosters
+                        intelligent decision-making, and contributes to a smarter, more interconnected global
+                        community. Through relentless pursuit of excellence, we aim to be the trusted partner
+                        for businesses and individuals seeking to navigate the evolving landscape of digital
+                        transformation. Together, let's build a future where technology not only meets
+                        expectations but exceeds them, creating a world that is smarter, more efficient, and
+                        more connected than ever before."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Engagement Model -->
+        <section id="engagement" class="section engagement">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>Customer Engagement <span class="text-gradient">Model</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="engagement-visual reveal-up">
+                    <img
+                        src="assets/images/ppt/slide6_img2.png"
+                        alt="Customer Engagement Model"
+                        class="engagement-img"
+                    />
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section id="services" class="section services">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>Our <span class="text-gradient">Services</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="app-grid">
+                    <!-- Service 1 -->
+                    <div class="app-card reveal-left stagger-1" style="--app-color: #00f3ff">
+                        <div class="app-icon">
+                            <img
+                                src="assets/images/ppt/slide8_img3.png"
+                                alt="Artificial Intelligence"
+                                class="service-icon"
+                            />
+                        </div>
+                        <h3>Artificial Intelligence</h3>
+                        <p>
+                            Advanced AI algorithms and machine learning models to power intelligent
+                            decision-making.
+                        </p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="app-card reveal-left stagger-2" style="--app-color: #ff00ff">
+                        <div class="app-icon">
+                            <img
+                                src="assets/images/ppt/slide8_img4.png"
+                                alt="Wireless Solutions"
+                                class="service-icon"
+                            />
+                        </div>
+                        <h3>Wireless Solutions</h3>
+                        <p>Expertise in Wi-Fi, Bluetooth, Zigbee, and LoRa protocols.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="app-card reveal-left stagger-3" style="--app-color: #00f3ff">
+                        <div class="app-icon">
+                            <img
+                                src="assets/images/ppt/slide8_img5.png"
+                                alt="IoT Platform"
+                                class="service-icon"
+                            />
+                        </div>
+                        <h3>IoT Platform</h3>
+                        <p>
+                            Scalable cloud platforms for data aggregation, analytics, and device management.
+                        </p>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="app-card reveal-left stagger-4" style="--app-color: #ff00ff">
+                        <div class="app-icon">
+                            <img
+                                src="assets/images/ppt/slide8_img6.png"
+                                alt="Chip Design"
+                                class="service-icon"
+                            />
+                        </div>
+                        <h3>Chip Design</h3>
+                        <p>Custom ASIC and FPGA design services to meet specific performance requirements.</p>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="app-card reveal-left stagger-1" style="--app-color: #00f3ff">
+                        <div class="app-icon">
+                            <img
+                                src="assets/images/ppt/slide8_img7.png"
+                                alt="Product Engineering"
+                                class="service-icon"
+                            />
+                        </div>
+                        <h3>Product Engineering</h3>
+                        <p>End-to-end product development from concept to production.</p>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="app-card reveal-left stagger-2" style="--app-color: #ff00ff">
+                        <div class="app-icon">
+                            <img src="assets/images/ppt/slide8_img8.png" alt="DevOps" class="service-icon" />
+                        </div>
+                        <h3>DevOps</h3>
+                        <p>
+                            Streamlined DevOps practices to accelerate development and ensure reliable
+                            deployment.
+                        </p>
+                    </div>
+                    <!-- Service 7 -->
+                    <div class="app-card reveal-left stagger-3" style="--app-color: #00f3ff">
+                        <div class="app-icon">
+                            <img
+                                src="assets/images/ppt/slide8_img9.png"
+                                alt="Software Development"
+                                class="service-icon"
+                            />
+                        </div>
+                        <h3>Software Development</h3>
+                        <p>Custom software solutions for embedded and enterprise applications.</p>
+                    </div>
+                    <!-- Service 8 -->
+                    <div class="app-card reveal-left stagger-4" style="--app-color: #ff00ff">
+                        <div class="app-icon">
+                            <img
+                                src="assets/images/ppt/slide8_img10.png"
+                                alt="Embedded Software"
+                                class="service-icon"
+                            />
+                        </div>
+                        <h3>Embedded Software</h3>
+                        <p>Optimized firmware and software solutions for resource-constrained systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why MAAKTEK -->
+        <section id="why-maaktek" class="section why-maaktek">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>Why <span class="text-gradient">MAAKTEK</span> ???</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="why-content reveal-up">
+                    <img src="assets/images/ppt/slide9_img11.png" alt="Why MAAKTEK" class="why-img" />
+                </div>
+            </div>
+        </section>
+
+        <!-- IoT Services -->
+        <section id="iot-services" class="section iot-services">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>IoT <span class="text-gradient">Services</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="iot-intro reveal-up">
+                    <h3>INTERNET OF THINGS</h3>
+                    <div class="iot-layers">
+                        <span class="layer">DEVICE</span>
+                        <span class="layer">GATEWAY</span>
+                        <span class="layer">SERVICE</span>
+                    </div>
+                    <p>
+                        THINK CREATE ANALYZE - We bring genuine value from IoT technologies by realizing
+                        business outcomes for our clients. Our end-to-end capabilities with sensors, gateways,
+                        connectivity, platforms, analytics, machine learning & artificial intelligence enables
+                        us to create digital transformation in a hyper-connected world.
+                    </p>
+                </div>
+                <div class="iot-grid">
+                    <!-- IoT Service 1 -->
+                    <div class="iot-card reveal-up stagger-1">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img19.png"
+                                alt="IoT Hardware Development"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>IoT Hardware Development</h3>
+                        <p>Custom circuit design and hardware prototyping for connected devices.</p>
+                    </div>
+                    <!-- IoT Service 2 -->
+                    <div class="iot-card reveal-up stagger-2">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img20.png"
+                                alt="Custom IoT App Development"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>Custom IoT App Development</h3>
+                        <p>
+                            User-friendly mobile and web applications for controlling and monitoring IoT
+                            systems.
+                        </p>
+                    </div>
+                    <!-- IoT Service 3 -->
+                    <div class="iot-card reveal-up stagger-3">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img21.png"
+                                alt="Maintenance Services"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>Maintenance Services</h3>
+                        <p>
+                            Post-release support to provide end users with the latest app versions for
+                            fault-free performance.
+                        </p>
+                    </div>
+                    <!-- IoT Service 4 -->
+                    <div class="iot-card reveal-up stagger-4">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img22.png"
+                                alt="Communication Modules"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>Communication Modules</h3>
+                        <p>Connectivity through Wi-Fi, Bluetooth, Ethernet, NFC, and LoRa.</p>
+                    </div>
+                    <!-- IoT Service 5 -->
+                    <div class="iot-card reveal-up stagger-1">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img23.png"
+                                alt="QA and Testing"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>QA and Testing</h3>
+                        <p>Comprehensive quality assurance and testing for IoT solutions.</p>
+                    </div>
+                    <!-- IoT Service 6 -->
+                    <div class="iot-card reveal-up stagger-2">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img24.png"
+                                alt="Implementation & Support"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>Implementation & Support</h3>
+                        <p>End-to-end implementation and ongoing support services.</p>
+                    </div>
+                    <!-- IoT Service 7 -->
+                    <div class="iot-card reveal-up stagger-3">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img25.png"
+                                alt="IoT Platform Development"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>IoT Platform Development</h3>
+                        <p>
+                            Scalable cloud platforms for data aggregation, analytics, and device management.
+                        </p>
+                    </div>
+                    <!-- IoT Service 8 -->
+                    <div class="iot-card reveal-up stagger-4">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img26.png"
+                                alt="Consulting Services"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>Consulting Services</h3>
+                        <p>Expert consulting for IoT strategy and implementation.</p>
+                    </div>
+                    <!-- IoT Service 9 -->
+                    <div class="iot-card reveal-up stagger-1">
+                        <div class="iot-icon">
+                            <img
+                                src="assets/images/ppt/slide14_img27.png"
+                                alt="Backend Development"
+                                class="iot-service-icon"
+                            />
+                        </div>
+                        <h3>Backend Development</h3>
+                        <p>Robust backend architecture for IoT data processing and storage.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What We Do - IoT Detailed -->
+        <section id="iot-detail" class="section iot-detail">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>What We Do in <span class="text-gradient">IoT</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="iot-detail-grid">
+                    <div class="iot-detail-card reveal-left stagger-1">
+                        <div class="detail-icon">
+                            <img
+                                src="assets/images/ppt/slide12_img13.png"
+                                alt="Device Connectivity"
+                                class="detail-img"
+                            />
+                        </div>
+                        <h3>Device Connectivity & Networking</h3>
+                        <p>
+                            We enable connectivity through Wi-Fi, Bluetooth, Ethernet, and NFC, LoRa. It
+                            includes Internet of Things programming of sensors across all connectable devices.
+                        </p>
+                    </div>
+                    <div class="iot-detail-card reveal-left stagger-2">
+                        <div class="detail-icon">
+                            <img
+                                src="assets/images/ppt/slide12_img14.png"
+                                alt="Mobile & Web API"
+                                class="detail-img"
+                            />
+                        </div>
+                        <h3>Mobile & Web API Development</h3>
+                        <p>
+                            Thoroughly designed UX/UI for all screens, including voice control and image
+                            recognition. Third-party API integration available.
+                        </p>
+                    </div>
+                    <div class="iot-detail-card reveal-left stagger-3">
+                        <div class="detail-icon">
+                            <img
+                                src="assets/images/ppt/slide12_img15.png"
+                                alt="Cloud Deployment"
+                                class="detail-img"
+                            />
+                        </div>
+                        <h3>Cloud Deployment</h3>
+                        <p>
+                            Cloud-based architectures for advanced scalability, security and accessibility of
+                            IoT data storage and processing.
+                        </p>
+                    </div>
+                    <div class="iot-detail-card reveal-left stagger-4">
+                        <div class="detail-icon">
+                            <img
+                                src="assets/images/ppt/slide13_img16.png"
+                                alt="Data Analytics"
+                                class="detail-img"
+                            />
+                        </div>
+                        <h3>Data Analytics</h3>
+                        <p>
+                            Custom or third-party analytical tools so that not one bit of valuable data sits
+                            unused.
+                        </p>
+                    </div>
+                    <div class="iot-detail-card reveal-left stagger-1">
+                        <div class="detail-icon">
+                            <img
+                                src="assets/images/ppt/slide13_img17.png"
+                                alt="Maintenance"
+                                class="detail-img"
+                            />
+                        </div>
+                        <h3>Maintenance</h3>
+                        <p>
+                            Post-release support to provide end users with the latest app versions for
+                            ultimate fault-free performance and security.
+                        </p>
+                    </div>
+                    <div class="iot-detail-card reveal-left stagger-2">
+                        <div class="detail-icon">
+                            <img
+                                src="assets/images/ppt/slide13_img18.png"
+                                alt="Blockchain & AI"
+                                class="detail-img"
+                            />
+                        </div>
+                        <h3>Blockchain & AI</h3>
+                        <p>
+                            Delivering tamper-proof and trainable Internet of Things systems based on
+                            blockchain and machine learning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PCB Design Services -->
+        <section id="pcb-design" class="section pcb-design">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>PCB Design <span class="text-gradient">Services</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="pcb-intro reveal-up">
+                    <div class="pcb-pillars">
+                        <span class="pillar">SCHEMATIC</span>
+                        <span class="pillar">CASING</span>
+                        <span class="pillar">LAYOUT</span>
+                    </div>
+                </div>
+                <div class="pcb-content reveal-up">
+                    <div class="pcb-visual">
+                        <img
+                            src="assets/images/ppt/slide15_img28.png"
+                            alt="PCB Design Services"
+                            class="pcb-img"
+                        />
+                    </div>
+                    <div class="pcb-text">
+                        <h3>PCB Design Services</h3>
+                        <p>
+                            We have a team of expert Hardware designers who are well experienced with
+                            mechanical design, Hardware Designing, PCB Designing (Schematic, Layout, Library).
+                        </p>
+                        <ul>
+                            <li>Schematic Design & Capture</li>
+                            <li>PCB Layout & Routing</li>
+                            <li>Library Creation & Management</li>
+                            <li>Mechanical Design & Casing</li>
+                            <li>Design for Manufacturing (DFM)</li>
+                            <li>Signal Integrity Analysis</li>
+                            <li>Thermal Analysis</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Industries -->
+        <section id="industries" class="section industries">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>Industries We <span class="text-gradient">Serve</span></h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="industries-grid">
+                    <div class="industry-card reveal-up stagger-1">
+                        <div class="industry-number">01</div>
+                        <h3>Automotive</h3>
+                    </div>
+                    <div class="industry-card reveal-up stagger-2">
+                        <div class="industry-number">02</div>
+                        <h3>Railways</h3>
+                    </div>
+                    <div class="industry-card reveal-up stagger-3">
+                        <div class="industry-number">03</div>
+                        <h3>Defence</h3>
+                    </div>
+                    <div class="industry-card reveal-up stagger-4">
+                        <div class="industry-number">04</div>
+                        <h3>Industrial Electronics</h3>
+                    </div>
+                    <div class="industry-card reveal-up stagger-1">
+                        <div class="industry-number">05</div>
+                        <h3>Business Intelligence</h3>
+                    </div>
+                    <div class="industry-card reveal-up stagger-2">
+                        <div class="industry-number">06</div>
                         <h3>Consumer Electronics</h3>
-                        <p>Specialized expertise in designing sleek, user-centric electronics that resonate with modern
-                            consumers.</p>
                     </div>
-                    <div class="tech-item reveal-up stagger-3">
-                        <div class="tech-visual core-visual"></div>
-                        <h3>Enterprise Security</h3>
-                        <p>Robust security protocols embedded at every layer to protect your data and infrastructure.
-                        </p>
+                    <div class="industry-card reveal-up stagger-3">
+                        <div class="industry-number">07</div>
+                        <h3>Agriculture</h3>
                     </div>
-                    <div class="tech-item reveal-up stagger-1">
-                        <div class="tech-visual ring-visual"></div>
-                        <h3>Lifecycle Support</h3>
-                        <p>From initial concept to post-deployment maintenance, we are with you every step of the way.
-                        </p>
+                    <div class="industry-card reveal-up stagger-4">
+                        <div class="industry-number">08</div>
+                        <h3>Healthcare</h3>
                     </div>
-                    <div class="tech-item reveal-up stagger-2">
-                        <div class="tech-visual wave-visual"></div>
-                        <h3>Localized in India</h3>
-                        <p>Deep understanding of the Indian market with local support and manufacturing insights.</p>
+                    <div class="industry-card reveal-up stagger-1">
+                        <div class="industry-number">09</div>
+                        <h3>Logistics</h3>
                     </div>
-                    <div class="tech-item reveal-up stagger-3">
-                        <div class="tech-visual core-visual"></div>
-                        <h3>Custom Integration</h3>
-                        <p>Seamless integration of new solutions with your existing systems and third-party services.
-                        </p>
+                    <div class="industry-card reveal-up stagger-2">
+                        <div class="industry-number">10</div>
+                        <h3>New Age Media & Education</h3>
+                    </div>
+                    <div class="industry-card reveal-up stagger-3">
+                        <div class="industry-number">11</div>
+                        <h3>Semiconductors</h3>
+                    </div>
+                    <div class="industry-card reveal-up stagger-4">
+                        <div class="industry-number">12</div>
+                        <h3>Telecom</h3>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Services -->
-    <section id="services" class="section services">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2>Our <span class="text-gradient">Services</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="app-grid">
-                <!-- Service 1 -->
-                <div class="app-card reveal-left stagger-1" style="--app-color: #00f3ff">
-                    <div class="app-icon">📟</div>
-                    <h3>IoT Hardware</h3>
-                    <p>Custom circuit design and hardware prototyping for connected devices.</p>
+        <!-- Major Projects -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>Major <span class="text-gradient">Projects</span></h2>
+                    <div class="section-line"></div>
                 </div>
-                <!-- Service 2 -->
-                <div class="app-card reveal-left stagger-2" style="--app-color: #ff00ff">
-                    <div class="app-icon">📱</div>
-                    <h3>IoT Apps</h3>
-                    <p>User-friendly mobile and web applications for controlling and monitoring IoT systems.</p>
-                </div>
-                <!-- Service 3 -->
-                <div class="app-card reveal-left stagger-3" style="--app-color: #00f3ff">
-                    <div class="app-icon">☁️</div>
-                    <h3>IoT Platforms</h3>
-                    <p>Scalable cloud platforms for data aggregation, analytics, and device management.</p>
-                </div>
-                <!-- Service 4 -->
-                <div class="app-card reveal-left stagger-4" style="--app-color: #ff00ff">
-                    <div class="app-icon">🖲️</div>
-                    <h3>Chip Design</h3>
-                    <p>Custom ASIC and FPGA design services to meet specific performance requirements.</p>
-                </div>
-                <!-- Service 5 -->
-                <div class="app-card reveal-left stagger-1" style="--app-color: #00f3ff">
-                    <div class="app-icon">🤖</div>
-                    <h3>Artificial Intelligence</h3>
-                    <p>Advanced AI algorithms and machine learning models to power intelligent decision-making.</p>
-                </div>
-                <!-- Service 6 -->
-                <div class="app-card reveal-left stagger-2" style="--app-color: #ff00ff">
-                    <div class="app-icon">💾</div>
-                    <h3>Embedded Software</h3>
-                    <p>Optimized firmware and software solutions for resource-constrained systems.</p>
-                </div>
-                <!-- Service 7 -->
-                <div class="app-card reveal-left stagger-3" style="--app-color: #00f3ff">
-                    <div class="app-icon">📡</div>
-                    <h3>Wireless Solutions</h3>
-                    <p>Expertise in Wi-Fi, Bluetooth, Zigbee, and LoRa protocols.</p>
-                </div>
-                <!-- Service 8 -->
-                <div class="app-card reveal-left stagger-4" style="--app-color: #ff00ff">
-                    <div class="app-icon">♾️</div>
-                    <h3>DevOps</h3>
-                    <p>Streamlined DevOps practices to accelerate development and ensure reliable deployment.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Industries -->
-    <section class="section industries">
-        <div class="container reveal-up">
-            <div class="section-header">
-                <h2>Industries We <span class="text-gradient">Serve</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="tech-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
-                <div class="tech-item">
-                    <h3>Automotive</h3>
-                </div>
-                <div class="tech-item">
-                    <h3>Defense</h3>
-                </div>
-                <div class="tech-item">
-                    <h3>Consumer Electronics</h3>
-                </div>
-                <div class="tech-item">
-                    <h3>Industrial Automation</h3>
-                </div>
-                <div class="tech-item">
-                    <h3>Healthcare</h3>
-                </div>
-                <div class="tech-item">
-                    <h3>Smart Cities</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Major Projects -->
-    <section id="projects" class="section projects">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2>Major <span class="text-gradient">Projects</span></h2>
-                <div class="section-line"></div>
-            </div>
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card reveal-up stagger-1">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>CNG Refill Data Logging</h3>
-                        <span class="tag">Industrial IoT</span>
-                        <p>Automated data logging system for CNG stations.</p>
-                    </div>
-                </div>
-                <!-- Project 2 -->
-                <div class="project-card reveal-up stagger-2">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>Smart Trackers (ARAI)</h3>
-                        <span class="tag">Automotive</span>
-                        <p>Certified GPS tracking units for MMI.</p>
-                    </div>
-                </div>
-                <!-- Project 3 -->
-                <div class="project-card reveal-up stagger-3">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>ADAS System</h3>
-                        <span class="tag">Safety</span>
-                        <p>Advanced Driver Assistance System prototypes.</p>
-                    </div>
-                </div>
-                <!-- Project 4 -->
-                <div class="project-card reveal-up stagger-4">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>Smart Home Control</h3>
-                        <span class="tag">Consumer IoT</span>
-                        <p>Centralized home automation hub.</p>
-                    </div>
-                </div>
-                <!-- Project 5 -->
-                <div class="project-card reveal-up stagger-1">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>Energy Monitoring 4.0</h3>
-                        <span class="tag">Industry 4.0</span>
-                        <p>Real-time energy consumption analytics.</p>
-                    </div>
-                </div>
-                <!-- Project 6 -->
-                <div class="project-card reveal-up stagger-2">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>Tanmay Surveillance</h3>
-                        <span class="tag">Defense</span>
-                        <p>Advanced surveillance system for Indian Army.</p>
-                    </div>
-                </div>
-                <!-- Project 7 -->
-                <div class="project-card reveal-up stagger-3">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>Bullet Penetration Detect</h3>
-                        <span class="tag">Defense</span>
-                        <p>Sensor system for ballistic testing.</p>
-                    </div>
-                </div>
-                <!-- Project 8 -->
-                <div class="project-card reveal-up stagger-4">
-                    <div class="project-image" style="background: linear-gradient(45deg, #111, #1a1a1a);"></div>
-                    <div class="project-info">
-                        <h3>Pole Top Meter</h3>
-                        <span class="tag">Utility</span>
-                        <p>Smart metering solution for Tata Power.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Mission Profiles -->
-    <section id="mission-profiles" class="section mission-profiles">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2>Mission <span class="text-gradient">Profiles</span></h2>
-                <div class="section-line"></div>
-                <div class="mission-header-actions">
-                    <a href="#" class="secure-link">SECURE</a>
-                    <a href="#" class="secure-link">SECTORS</a>
-                </div>
-            </div>
-
-            <div class="mission-grid">
-                <!-- Large Card (Left) -->
-                <div class="mission-card large reveal-right stagger-1">
-                    <div class="mission-bg" style="background-image: url('assets/mission-globe.png');"></div>
-                    <div class="mission-overlay"></div>
-                    <div class="mission-content">
-                        <div class="mission-icon">↗</div>
-                        <span class="mission-tag">PRIMARY OBJECTIVE</span>
-                        <h3>ORBITAL LIFTING</h3>
-                        <p>Replacing conventional chemical rockets with silent, reusable antigravity lifters for massive
-                            payload satellite deployment at 1/100th the cost.</p>
-                    </div>
-                </div>
-
-                <!-- Stacked Cards (Right) -->
-                <div class="mission-stack">
-                    <div class="mission-card small reveal-left stagger-2">
-                        <div class="mission-bg" style="background-image: url('assets/mission-mars.png');"></div>
-                        <div class="mission-overlay"></div>
-                        <div class="mission-content">
-                            <h3>DEEP SPACE</h3>
-                            <div class="mission-meta">MARS TRANSIT: -60% TIME</div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal-up stagger-1">
+                        <div class="project-image">
+                            <img
+                                src="assets/images/ppt/slide13_img16.png"
+                                alt="CNG Refill Data Logging System"
+                                class="project-visual"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>CNG Refill Data Logging System</h3>
+                            <span class="tag">Industrial IoT</span>
+                            <p>Automated data logging system for CNG stations.</p>
                         </div>
                     </div>
-                    <div class="mission-card small reveal-left stagger-3">
-                        <div class="mission-bg" style="background-image: url('assets/mission-city.png');"></div>
-                        <div class="mission-overlay"></div>
-                        <div class="mission-content">
-                            <h3>ATMOSPHERIC</h3>
-                            <div class="mission-meta">LOITER TIME: INFINITE</div>
+                    <!-- Project 2 -->
+                    <div class="project-card reveal-up stagger-2">
+                        <div class="project-image">
+                            <img
+                                src="assets/images/ppt/slide12_img13.png"
+                                alt="ARAI Certified Smart Trackers for MMI"
+                                class="project-visual"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>ARAI Certified Smart Trackers for MMI</h3>
+                            <span class="tag">Automotive</span>
+                            <p>Certified GPS tracking units for MMI.</p>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card reveal-up stagger-3">
+                        <div class="project-image">
+                            <img
+                                src="assets/images/ppt/slide13_img18.png"
+                                alt="ADAS System"
+                                class="project-visual"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>ADAS System</h3>
+                            <span class="tag">Safety</span>
+                            <p>Advanced Driver Assistance System prototypes.</p>
+                        </div>
+                    </div>
+                    <!-- Project 4 -->
+                    <div class="project-card reveal-up stagger-4">
+                        <div class="project-image has-photo">
+                            <img
+                                src="assets/images/ppt/slide20_img29.png"
+                                alt="Smart Home Control System"
+                                class="project-photo"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>Smart Home Control System</h3>
+                            <span class="tag">Consumer IoT</span>
+                            <p>Centralized home automation hub.</p>
+                        </div>
+                    </div>
+                    <!-- Project 5 -->
+                    <div class="project-card reveal-up stagger-1">
+                        <div class="project-image">
+                            <img
+                                src="assets/images/ppt/slide14_img19.png"
+                                alt="Energy Monitoring System for Industry 4.0"
+                                class="project-visual"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>Energy Monitoring System for Industry 4.0</h3>
+                            <span class="tag">Industry 4.0</span>
+                            <p>Real-time energy consumption analytics.</p>
+                        </div>
+                    </div>
+                    <!-- Project 6 -->
+                    <div class="project-card reveal-up stagger-2">
+                        <div class="project-image">
+                            <img
+                                src="assets/images/ppt/slide14_img23.png"
+                                alt="Tanmay Surveillance System for Indian Army"
+                                class="project-visual"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>Tanmay Surveillance System for Indian Army</h3>
+                            <span class="tag">Defense</span>
+                            <p>Advanced surveillance system for Indian Army.</p>
+                        </div>
+                    </div>
+                    <!-- Project 7 -->
+                    <div class="project-card reveal-up stagger-3">
+                        <div class="project-image">
+                            <img
+                                src="assets/images/ppt/slide13_img17.png"
+                                alt="Bullet Penetration Detection System for Indian Army"
+                                class="project-visual"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>Bullet Penetration Detection System for Indian Army</h3>
+                            <span class="tag">Defense</span>
+                            <p>Sensor system for ballistic testing.</p>
+                        </div>
+                    </div>
+                    <!-- Project 8 -->
+                    <div class="project-card reveal-up stagger-4">
+                        <div class="project-image">
+                            <img
+                                src="assets/images/ppt/slide14_img25.png"
+                                alt="Pole Top Meter System for Tata Power"
+                                class="project-visual"
+                            />
+                        </div>
+                        <div class="project-info">
+                            <h3>Pole Top Meter System for Tata Power</h3>
+                            <span class="tag">Utility</span>
+                            <p>Smart metering solution for Tata Power.</p>
                         </div>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Stats Footer -->
-            <div class="mission-stats reveal-up stagger-4">
-                <div class="stat-item">
-                    <div class="stat-value">98<span class="unit">%</span></div>
-                    <div class="stat-label">FUEL EFFICIENCY</div>
+        <!-- Mission Profiles -->
+        <section id="mission-profiles" class="section mission-profiles">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2>Mission <span class="text-gradient">Profiles</span></h2>
+                    <div class="section-line"></div>
+                    <div class="mission-header-actions">
+                        <a href="#" class="secure-link">SECURE</a>
+                        <a href="#" class="secure-link">SECTORS</a>
+                    </div>
                 </div>
-                <div class="vertical-divider"></div>
-                <div class="stat-item">
-                    <div class="stat-value">0<span class="unit">dB</span></div>
-                    <div class="stat-label">NOISE POLLUTION</div>
+
+                <div class="mission-grid">
+                    <!-- Large Card (Left) -->
+                    <div class="mission-card large reveal-right stagger-1">
+                        <div
+                            class="mission-bg"
+                            style="background-image: url(&quot;assets/images/mission/mission-globe.png&quot;)"
+                        ></div>
+                        <div class="mission-overlay"></div>
+                        <div class="mission-content">
+                            <div class="mission-icon">↗</div>
+                            <span class="mission-tag">PRIMARY OBJECTIVE</span>
+                            <h3>ORBITAL LIFTING</h3>
+                            <p>
+                                Replacing conventional chemical rockets with silent, reusable antigravity
+                                lifters for massive payload satellite deployment at 1/100th the cost.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Stacked Cards (Right) -->
+                    <div class="mission-stack">
+                        <div class="mission-card small reveal-left stagger-2">
+                            <div
+                                class="mission-bg"
+                                style="
+                                    background-image: url(&quot;assets/images/mission/mission-mars.png&quot;);
+                                "
+                            ></div>
+                            <div class="mission-overlay"></div>
+                            <div class="mission-content">
+                                <h3>DEEP SPACE</h3>
+                                <div class="mission-meta">MARS TRANSIT: -60% TIME</div>
+                            </div>
+                        </div>
+                        <div class="mission-card small reveal-left stagger-3">
+                            <div
+                                class="mission-bg"
+                                style="
+                                    background-image: url(&quot;assets/images/mission/mission-city.png&quot;);
+                                "
+                            ></div>
+                            <div class="mission-overlay"></div>
+                            <div class="mission-content">
+                                <h3>ATMOSPHERIC</h3>
+                                <div class="mission-meta">LOITER TIME: INFINITE</div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <div class="vertical-divider"></div>
-                <div class="stat-item">
-                    <div class="stat-value">12<span class="unit">G</span></div>
-                    <div class="stat-label">MAX ACCELERATION</div>
-                </div>
-                <div class="vertical-divider"></div>
-                <div class="stat-item">
-                    <div class="stat-value">∞</div>
-                    <div class="stat-label">HOVER DURATION</div>
+
+                <!-- Stats Footer -->
+                <div class="mission-stats reveal-up stagger-4">
+                    <div class="stat-item">
+                        <div class="stat-value">98<span class="unit">%</span></div>
+                        <div class="stat-label">FUEL EFFICIENCY</div>
+                    </div>
+                    <div class="vertical-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-value">0<span class="unit">dB</span></div>
+                        <div class="stat-label">NOISE POLLUTION</div>
+                    </div>
+                    <div class="vertical-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-value">12<span class="unit">G</span></div>
+                        <div class="stat-label">MAX ACCELERATION</div>
+                    </div>
+                    <div class="vertical-divider"></div>
+                    <div class="stat-item">
+                        <div class="stat-value">∞</div>
+                        <div class="stat-label">HOVER DURATION</div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact -->
-    <section id="contact" class="section contact">
-        <div class="container">
-            <div class="contact-wrapper reveal-up">
-                <div class="contact-text">
-                    <h2>Contact <span class="text-gradient">Us</span></h2>
-                    <p>Ready to start your next project? Get in touch with us today.</p>
-                    <div class="contact-detail-item">
-                        <strong>📍 Location:</strong> Greater Noida Alpha 1A
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="contact-wrapper reveal-up">
+                    <div class="contact-text">
+                        <h2>Contact <span class="text-gradient">Us</span></h2>
+                        <p>Ready to start your next project? Get in touch with us today.</p>
+                        <div class="contact-detail-item">
+                            <span class="contact-ic">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="15"
+                                    height="15"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </span>
+                            <span><strong>Location:</strong> Greater Noida Alpha 1A</span>
+                        </div>
+                        <div class="contact-detail-item">
+                            <span class="contact-ic">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="15"
+                                    height="15"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                                    />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </span>
+                            <span><strong>Email:</strong> info@maaktek.com</span>
+                        </div>
+                        <div class="contact-detail-item">
+                            <span class="contact-ic">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="15"
+                                    height="15"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                                    />
+                                </svg>
+                            </span>
+                            <span><strong>Contact:</strong> Mohit Kumar - 7503173657</span>
+                        </div>
                     </div>
-                    <div class="contact-detail-item">
-                        <strong>📧 Email:</strong> info@maaktek.com
-                    </div>
+                    <form class="contact-form">
+                        <div class="input-group">
+                            <input type="text" required />
+                            <label>Name</label>
+                            <span class="bar"></span>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" required />
+                            <label>Email</label>
+                            <span class="bar"></span>
+                        </div>
+                        <div class="input-group">
+                            <textarea required></textarea>
+                            <label>Message</label>
+                            <span class="bar"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
                 </div>
-                <form class="contact-form">
-                    <div class="input-group">
-                        <input type="text" required>
-                        <label>Name</label>
-                        <span class="bar"></span>
-                    </div>
-                    <div class="input-group">
-                        <input type="email" required>
-                        <label>Email</label>
-                        <span class="bar"></span>
-                    </div>
-                    <div class="input-group">
-                        <textarea required></textarea>
-                        <label>Message</label>
-                        <span class="bar"></span>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
-                </form>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <h3>MAAKTEK</h3>
-                <p>Energizing Innovation</p>
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-glow"></div>
+            <div class="container footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/images/logos/logo1.svg" alt="MAAKTEK" class="footer-logo-icon" />
+                        <img
+                            src="assets/images/logos/logo2.svg"
+                            alt="MAAKTEK SOLUTIONS"
+                            class="footer-logo-text"
+                        />
+                    </div>
+                    <img
+                        src="assets/images/logos/logo3.svg"
+                        alt="Energizing Innovation"
+                        class="footer-tagline-img"
+                    />
+                    <p class="footer-desc">
+                        A Design &amp; Product Company focused on Intelligent Electronics, AI, IoT, Embedded
+                        Systems, Semiconductor Services and Chip-to-Cloud solutions.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#vision">Vision &amp; Approach</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#industries">Industries</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links-list">
+                        <li><a href="#services">Artificial Intelligence</a></li>
+                        <li><a href="#services">Wireless Solutions</a></li>
+                        <li><a href="#services">IoT Platform</a></li>
+                        <li><a href="#services">Chip Design</a></li>
+                        <li><a href="#iot-services">IoT Services</a></li>
+                        <li><a href="#pcb-design">PCB Design</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <span class="footer-ic">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </span>
+                            <span>Greater Noida Alpha 1A</span>
+                        </li>
+                        <li>
+                            <span class="footer-ic">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                                    />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </span>
+                            <a href="mailto:info@maaktek.com">info@maaktek.com</a>
+                        </li>
+                        <li>
+                            <span class="footer-ic">
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    width="14"
+                                    height="14"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                                    />
+                                </svg>
+                            </span>
+                            <a href="tel:7503173657">Mohit Kumar - 7503173657</a>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="footer-cta">Start a Project</a>
+                </div>
             </div>
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
+
+            <div class="footer-bottom">
+                <div class="container footer-bottom-inner">
+                    <p class="copyright">&copy; 2025 MAAKTEK SOLUTIONS. All Rights Reserved.</p>
+                    <p class="footer-made">Energizing Innovation</p>
+                </div>
             </div>
-            <p class="copyright">&copy; 2025 MAAKTEK SOLUTIONS. All Rights Reserved.</p>
-        </div>
-    </footer>
+        </footer>
 
-    <script src="script.js"></script>
-</body>
-
+        <script src="assets/js/script.js"></script>
+    </body>
 </html>
