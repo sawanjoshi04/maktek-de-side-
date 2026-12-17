@@ -8,6 +8,7 @@ Intelligent Electronics, AI, IoT, Embedded Systems and Semiconductor Services.
 ```
 maaktek-website/
 ├── index.html                  # Main page (single-page site)
+├── products.html               # Products page (IETM, Factory 4.0, VIO, CNC)
 ├── README.md
 └── assets/
     ├── css/
@@ -39,6 +40,6 @@ Then visit `http://localhost:8080`.
 
 ## Tech Stack
 
-- HTML5, CSS3 (custom properties, 3D transforms, keyframe animations)
-- Vanilla JavaScript (Canvas starfield, IntersectionObserver reveals)
-- Google Fonts: Orbitron & Rajdhani
+-   HTML5, CSS3 (custom properties, 3D transforms, keyframe animations)
+-   Vanilla JavaScript (Canvas starfield, IntersectionObserver reveals)
+-   Google Fonts: Orbitron & Rajdhani
