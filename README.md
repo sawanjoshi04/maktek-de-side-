@@ -8,7 +8,7 @@ Intelligent Electronics, AI, IoT, Embedded Systems and Semiconductor Services.
 ```
 maaktek-website/
 ├── index.html                  # Main page (single-page site)
-├── products.html               # Products page (IETM, Factory 4.0, VIO, CNC)
+├── products.html               # Products page (IETM, Factory 4.0, VIO)
 ├── README.md
 └── assets/
     ├── css/
