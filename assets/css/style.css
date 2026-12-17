@@ -170,6 +170,7 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 24px;
     width: 100%;
 }
 
@@ -177,6 +178,7 @@ a {
     display: flex;
     align-items: center;
     gap: 12px;
+    flex-shrink: 0;
 }
 
 .logo-symbol {
@@ -208,13 +210,14 @@ a {
 
 .navbar-menu {
     display: flex;
-    gap: 14px;
+    gap: 10px;
+    flex-shrink: 0;
 }
 
 .nav-link {
-    font-size: 0.82rem;
+    font-size: 0.77rem;
     font-weight: 600;
-    letter-spacing: 0.5px;
+    letter-spacing: 0.3px;
     color: var(--text-gray);
     position: relative;
     padding-bottom: 5px;
@@ -260,7 +263,8 @@ a {
 .navbar-actions {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
+    flex-shrink: 0;
 }
 
 .search-bar {
@@ -276,7 +280,7 @@ a {
     border-radius: 20px;
     color: var(--text-white);
     font-family: var(--font-body);
-    width: 140px;
+    width: 102px;
     transition: var(--transition);
     font-size: 0.85rem;
 }
@@ -2389,11 +2393,77 @@ a {
     }
 
     .navbar-menu {
-        gap: 13px;
+        gap: 9px;
     }
 
     .nav-link {
-        font-size: 0.8rem;
+        font-size: 0.76rem;
+    }
+}
+
+@media (max-width: 1120px) {
+    .navbar-container {
+        gap: 14px;
+    }
+
+    .navbar-menu {
+        gap: 7px;
+    }
+
+    .nav-link {
+        font-size: 0.71rem;
+        letter-spacing: 0;
+    }
+
+    .logo {
+        gap: 9px;
+    }
+
+    .logo-symbol {
+        width: 34px;
+        height: 34px;
+    }
+
+    .logo-text {
+        font-size: 0.92rem;
+    }
+
+    .logo-tagline {
+        font-size: 0.58rem;
+    }
+
+    .btn-connect {
+        padding: 8px 12px;
+        font-size: 0.68rem;
+    }
+}
+
+@media (max-width: 1000px) {
+    .navbar-menu {
+        gap: 6px;
+    }
+
+    .nav-link {
+        font-size: 0.69rem;
+    }
+
+    .logo-text {
+        font-size: 0.88rem;
+    }
+
+    .btn-connect {
+        padding: 7px 10px;
+    }
+}
+
+@media (max-width: 990px) {
+    .navbar-menu,
+    .navbar-actions {
+        display: none;
+    }
+
+    .navbar-toggle {
+        display: flex;
     }
 }
 
